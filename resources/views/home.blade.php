@@ -17,6 +17,9 @@
             <a href="{{ route('posts.show', $post->slug) }}" class="text-blue-600 hover:underline">
                 {{ $post->title }}
             </a>
+            <span class="text-gray-500 text-sm">
+                ({{ $post->published_at->format('d.m.Y') }})
+            </span>
         </li>
     @empty
         <li>Статей ще немає.</li>

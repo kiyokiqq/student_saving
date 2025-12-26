@@ -24,3 +24,5 @@ Route::get('/blog/{slug}', [PostController::class, 'show'])->name('posts.show');
 
 // Статті по категорії
 Route::get('/category/{slug}', [CategoryController::class, 'show'])->name('categories.show');
+Route::get('/categories', [CategoryController::class, 'index'])->name('categories.index');
+
